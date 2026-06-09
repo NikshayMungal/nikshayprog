@@ -1,0 +1,42 @@
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.exe
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.deps.json
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.runtimeconfig.json
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.pdb
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\App.baml
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2_MarkupCompile.cache
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.g.resources
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.AssemblyInfoInputs.cache
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.AssemblyInfo.cs
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.csproj.CoreCompileInputs.cache
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\refint\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.pdb
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.genruntimeconfig.cache
+C:\Users\Jessica Mungal\source\repos\Prog6221 POE P2\Prog6221 POE P2\obj\Debug\net10.0-windows\ref\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.exe
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.deps.json
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.runtimeconfig.json
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Prog6221 POE P2.pdb
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\App.baml
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2_MarkupCompile.cache
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.g.resources
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.AssemblyInfoInputs.cache
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.AssemblyInfo.cs
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.csproj.CoreCompileInputs.cache
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.sourcelink.json
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\refint\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.pdb
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\Prog6221 POE P2.genruntimeconfig.cache
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\obj\Debug\net10.0-windows\ref\Prog6221 POE P2.dll
+C:\Users\Jessica Mungal\source\repos\prog6221-g2-2026-poe-NikshayMungal\Prog6221 POE P2\bin\Debug\net10.0-windows\Assets\greeting.wav
